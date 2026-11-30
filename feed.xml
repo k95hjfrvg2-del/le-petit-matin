@@ -13,7 +13,18 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <itunes:owner><itunes:name>Petit Matin Good Vibes</itunes:name><itunes:email>podcast@users.noreply.github.com</itunes:email></itunes:owner>
-  <lastBuildDate>Sun, 29 Nov 2026 04:55:30 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 04:55:00 +0000</lastBuildDate>
+  <item>
+   <title>Lundi 30 novembre : la Saint-Andrew</title>
+   <description>L'Espagne bascule à droite, le budget au Sénat, Nvidia et Apple, la mode Hyunbaek core, Takayama, la Louisiane de 1803 et le premier match de football international.</description>
+   <itunes:summary>L'Espagne bascule à droite, le budget au Sénat, Nvidia et Apple, la mode Hyunbaek core, Takayama, la Louisiane de 1803 et le premier match de football international.</itunes:summary>
+   <enclosure url="https://k95hjfrvg2-del.github.io/le-petit-matin/episodes/2026-11-30.mp3" length="2981997" type="audio/mpeg"/>
+   <guid isPermaLink="false">le-petit-matin-2026-11-30</guid>
+   <pubDate>Mon, 30 Nov 2026 05:00:00 +0000</pubDate>
+   <itunes:duration>373</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Dimanche 29 novembre : Pong, Templiers et Hampi</title>
    <description>L'Espagne vote, Taïwan élit ses maires, Apple contre OpenAI, le Bar Raiser d'Amazon, Hampi en Inde, les ramen libre-service de Harajuku, Montaigne, la mort de Philippe le Bel et la naissance de Pong.</description>
@@ -330,17 +341,6 @@
    <guid isPermaLink="false">le-petit-matin-2026-11-01</guid>
    <pubDate>Sun, 01 Nov 2026 05:00:00 +0000</pubDate>
    <itunes:duration>405</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-  </item>
-  <item>
-   <title>Samedi 31 octobre : Halloween, thé et Girondins</title>
-   <description>Inflation en France, l'Irlande et l'unité, piratage record de Binance, votes anticipés record aux États-Unis, Apple et Samsung ; le nemawashi, le sanctuaire d'Ise, la mode du thé en Corée, Victor Hugo, les Girondins et les thèses de Luther.</description>
-   <itunes:summary>Inflation en France, l'Irlande et l'unité, piratage record de Binance, votes anticipés record aux États-Unis, Apple et Samsung ; le nemawashi, le sanctuaire d'Ise, la mode du thé en Corée, Victor Hugo, les Girondins et les thèses de Luther.</itunes:summary>
-   <enclosure url="https://k95hjfrvg2-del.github.io/le-petit-matin/episodes/2026-10-31.mp3" length="3137901" type="audio/mpeg"/>
-   <guid isPermaLink="false">le-petit-matin-2026-10-31</guid>
-   <pubDate>Sat, 31 Oct 2026 05:00:00 +0000</pubDate>
-   <itunes:duration>392</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
   </item>

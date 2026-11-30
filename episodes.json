@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-11-30",
+  "title": "Lundi 30 novembre : la Saint-Andrew",
+  "summary": "L'Espagne bascule à droite, le budget au Sénat, Nvidia et Apple, la mode Hyunbaek core, Takayama, la Louisiane de 1803 et le premier match de football international.",
+  "bytes": 2981997,
+  "duration": 373
+ },
+ {
   "date": "2026-11-29",
   "title": "Dimanche 29 novembre : Pong, Templiers et Hampi",
   "summary": "L'Espagne vote, Taïwan élit ses maires, Apple contre OpenAI, le Bar Raiser d'Amazon, Hampi en Inde, les ramen libre-service de Harajuku, Montaigne, la mort de Philippe le Bel et la naissance de Pong.",
@@ -201,12 +208,5 @@
   "summary": "Manifestations en France, Flávio Bolsonaro en Floride, Pyongyang inflexible, mi-mandat américaines, Apple avant ses résultats et Microsoft ; l'échelle d'inférence ; Undas à Manille ; les plaques Pokémon de Gunma ; Lamartine ; la Toussaint rouge de 1954 et le séisme de Lisbonne de 1755.",
   "bytes": 3242349,
   "duration": 405
- },
- {
-  "date": "2026-10-31",
-  "title": "Samedi 31 octobre : Halloween, thé et Girondins",
-  "summary": "Inflation en France, l'Irlande et l'unité, piratage record de Binance, votes anticipés record aux États-Unis, Apple et Samsung ; le nemawashi, le sanctuaire d'Ise, la mode du thé en Corée, Victor Hugo, les Girondins et les thèses de Luther.",
-  "bytes": 3137901,
-  "duration": 392
  }
 ]
