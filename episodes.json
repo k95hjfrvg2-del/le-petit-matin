@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-01",
+  "title": "Mardi 1er décembre : le tunnel et le rouge",
+  "summary": "Récession en France, procès Duterte, Taïwan, Chambre américaine, Apple en (RED), les OKR, Lukang à Taïwan, le mot de l'année au Japon, Rivarol, la jonction du tunnel sous la Manche et Rosa Parks.",
+  "bytes": 3050349,
+  "duration": 381
+ },
+ {
   "date": "2026-11-30",
   "title": "Lundi 30 novembre : la Saint-Andrew",
   "summary": "L'Espagne bascule à droite, le budget au Sénat, Nvidia et Apple, la mode Hyunbaek core, Takayama, la Louisiane de 1803 et le premier match de football international.",
@@ -201,12 +208,5 @@
   "summary": "Jour des défunts ; gazole moins cher, tension dans le Golfe, le FBI accuse Pyongyang pour Binance, mi-mandat américaines demain, résultats d'Apple ce soir, lunettes Samsung repoussées ; la franchise radicale de Kim Scott ; Shichi-Go-San à Tokyo ; le JOMO en Corée ; Proust ; les biens du clergé en 1789 ; la naissance de la télévision BBC en 1936.",
   "bytes": 3208365,
   "duration": 401
- },
- {
-  "date": "2026-11-01",
-  "title": "Dimanche 1er novembre : Toussaint, de Manille à Lisbonne",
-  "summary": "Manifestations en France, Flávio Bolsonaro en Floride, Pyongyang inflexible, mi-mandat américaines, Apple avant ses résultats et Microsoft ; l'échelle d'inférence ; Undas à Manille ; les plaques Pokémon de Gunma ; Lamartine ; la Toussaint rouge de 1954 et le séisme de Lisbonne de 1755.",
-  "bytes": 3242349,
-  "duration": 405
  }
 ]
