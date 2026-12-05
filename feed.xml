@@ -13,7 +13,18 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <itunes:owner><itunes:name>Petit Matin Good Vibes</itunes:name><itunes:email>podcast@users.noreply.github.com</itunes:email></itunes:owner>
-  <lastBuildDate>Fri, 04 Dec 2026 04:57:06 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 05:10:04 +0000</lastBuildDate>
+  <item>
+   <title>Samedi 5 décembre : le franc, la Prohibition et Nagasaki</title>
+   <description>Haïti et l'Assemblée, l'incendie de Sarov, la peine de Yoon réduite, l'emploi américain recule, Apple et les assistants d'IA, le pliant de Huawei ; l'entretien de rétention, Nagasaki, les mots de l'année en Chine, Balzac, la naissance du franc en 1360 et la fin de la Prohibition en 1933.</description>
+   <itunes:summary>Haïti et l'Assemblée, l'incendie de Sarov, la peine de Yoon réduite, l'emploi américain recule, Apple et les assistants d'IA, le pliant de Huawei ; l'entretien de rétention, Nagasaki, les mots de l'année en Chine, Balzac, la naissance du franc en 1360 et la fin de la Prohibition en 1933.</itunes:summary>
+   <enclosure url="https://k95hjfrvg2-del.github.io/le-petit-matin/episodes/2026-12-05.mp3" length="3329709" type="audio/mpeg"/>
+   <guid isPermaLink="false">le-petit-matin-2026-12-05</guid>
+   <pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+   <itunes:duration>416</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Vendredi 4 décembre : Richelieu, lanternes et poulet frit</title>
    <description>Danemark et dissuasion française, comité Nobel, Kim à Pékin, Kalshi, App Store Awards, Samsung ; principe du progrès ; Noël à San Fernando ; KFC Japon ; Boileau ; mort de Richelieu ; premier Observer.</description>
@@ -330,17 +341,6 @@
    <guid isPermaLink="false">le-petit-matin-2026-11-06</guid>
    <pubDate>Fri, 06 Nov 2026 05:00:00 +0000</pubDate>
    <itunes:duration>374</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-  </item>
-  <item>
-   <title>Jeudi 5 novembre : poudre, grève et lumières</title>
-   <description>Grève en France, inflation à quatre pour cent en zone euro, Sénat démocrate, Apple Intelligence en Chine ; le modèle Cynefin, Varanasi et Dev Deepavali, le Pepero Day coréen, Valéry, Rossbach et la Conspiration des poudres.</description>
-   <itunes:summary>Grève en France, inflation à quatre pour cent en zone euro, Sénat démocrate, Apple Intelligence en Chine ; le modèle Cynefin, Varanasi et Dev Deepavali, le Pepero Day coréen, Valéry, Rossbach et la Conspiration des poudres.</itunes:summary>
-   <enclosure url="https://k95hjfrvg2-del.github.io/le-petit-matin/episodes/2026-11-05.mp3" length="3121389" type="audio/mpeg"/>
-   <guid isPermaLink="false">le-petit-matin-2026-11-05</guid>
-   <pubDate>Thu, 05 Nov 2026 05:00:00 +0000</pubDate>
-   <itunes:duration>390</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
   </item>
