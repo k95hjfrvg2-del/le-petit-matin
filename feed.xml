@@ -13,7 +13,18 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <itunes:owner><itunes:name>Petit Matin Good Vibes</itunes:name><itunes:email>podcast@users.noreply.github.com</itunes:email></itunes:owner>
-  <lastBuildDate>Sun, 06 Dec 2026 05:02:21 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 04:54:54 +0000</lastBuildDate>
+  <item>
+   <title>Lundi 7 décembre : Milan, Ney et la bille bleue</title>
+   <description>Les mesures pour les étudiants, le F-16 d'Ormuz, la reprise des recherches du MH370, les tornades de l'Arkansas, Apple et Meta, la clôture de Chesterton, Milan à la Saint-Ambroise, les konbini japonais, La Fontaine, le maréchal Ney et la photo de la Terre d'Apollo 17.</description>
+   <itunes:summary>Les mesures pour les étudiants, le F-16 d'Ormuz, la reprise des recherches du MH370, les tornades de l'Arkansas, Apple et Meta, la clôture de Chesterton, Milan à la Saint-Ambroise, les konbini japonais, La Fontaine, le maréchal Ney et la photo de la Terre d'Apollo 17.</itunes:summary>
+   <enclosure url="https://k95hjfrvg2-del.github.io/le-petit-matin/episodes/2026-12-07.mp3" length="3125613" type="audio/mpeg"/>
+   <guid isPermaLink="false">le-petit-matin-2026-12-07</guid>
+   <pubDate>Mon, 07 Dec 2026 05:00:00 +0000</pubDate>
+   <itunes:duration>391</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Dimanche 6 décembre : la Saint-Nicolas</title>
    <description>Bonne fête Nicolas ; passeurs de la Manche, le MI6 à Doha, le Kospi chute, Bolton condamné, Apple Pay en justice, Nvidia ; job crafting ; Penang ; la jeunesse coréenne boude la promotion ; Chamfort ; Anne de Bretagne à Langeais ; le traité anglo-irlandais.</description>
@@ -330,17 +341,6 @@
    <guid isPermaLink="false">le-petit-matin-2026-11-08</guid>
    <pubDate>Sun, 08 Nov 2026 05:00:00 +0000</pubDate>
    <itunes:duration>378</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-  </item>
-  <item>
-   <title>Samedi 7 novembre : masques d'Andong et île des Faisans</title>
-   <description>Crues en Corse, démission au Paraguay, Bourses asiatiques, emploi américain, nouveaux iPad et Mac, rafale de questions, Andong, arcades japonaises en panne, Camus, traité des Pyrénées et révolution d'Octobre.</description>
-   <itunes:summary>Crues en Corse, démission au Paraguay, Bourses asiatiques, emploi américain, nouveaux iPad et Mac, rafale de questions, Andong, arcades japonaises en panne, Camus, traité des Pyrénées et révolution d'Octobre.</itunes:summary>
-   <enclosure url="https://k95hjfrvg2-del.github.io/le-petit-matin/episodes/2026-11-07.mp3" length="3247725" type="audio/mpeg"/>
-   <guid isPermaLink="false">le-petit-matin-2026-11-07</guid>
-   <pubDate>Sat, 07 Nov 2026 05:00:00 +0000</pubDate>
-   <itunes:duration>406</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
   </item>
