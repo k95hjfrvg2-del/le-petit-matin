@@ -13,7 +13,18 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <itunes:owner><itunes:name>Petit Matin Good Vibes</itunes:name><itunes:email>podcast@users.noreply.github.com</itunes:email></itunes:owner>
-  <lastBuildDate>Tue, 08 Dec 2026 05:07:17 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 04:57:23 +0000</lastBuildDate>
+  <item>
+   <title>Mercredi 9 décembre : la glace et la laïcité</title>
+   <description>Un 49.3 sur la Sécu, l'AfD à la tête d'un Land, les exportations chinoises, Ocasio-Cortez vise le Sénat, l'iPhone à crédit et Samsung ; la mission à durée définie ; Harbin et ses lanternes de glace ; les fêtes sans alcool des jeunes Coréens ; Victor Hugo ; la loi de 1905 ; la souris d'Engelbart.</description>
+   <itunes:summary>Un 49.3 sur la Sécu, l'AfD à la tête d'un Land, les exportations chinoises, Ocasio-Cortez vise le Sénat, l'iPhone à crédit et Samsung ; la mission à durée définie ; Harbin et ses lanternes de glace ; les fêtes sans alcool des jeunes Coréens ; Victor Hugo ; la loi de 1905 ; la souris d'Engelbart.</itunes:summary>
+   <enclosure url="https://k95hjfrvg2-del.github.io/le-petit-matin/episodes/2026-12-09.mp3" length="3217773" type="audio/mpeg"/>
+   <guid isPermaLink="false">le-petit-matin-2026-12-09</guid>
+   <pubDate>Wed, 09 Dec 2026 05:00:00 +0000</pubDate>
+   <itunes:duration>402</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Mardi 8 décembre : des bougies plein les fenêtres</title>
    <description>L'Immaculée Conception et la cinquième bougie de Hanoukka ; mesures pour lycéens et étudiants, Gadi Eisenkot en Israël, recul de l'économie japonaise, menace de paralysie à Washington, Apple et Powermat, Muse dans CarPlay ; la procédure équitable ; Bodh Gaya ; le thé au lait géant en Chine ; Louise Labé ; la Fête des Lumières de Lyon ; la fin de l'URSS.</description>
@@ -330,17 +341,6 @@
    <guid isPermaLink="false">le-petit-matin-2026-11-10</guid>
    <pubDate>Tue, 10 Nov 2026 05:00:00 +0000</pubDate>
    <itunes:duration>390</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-  </item>
-  <item>
-   <title>Lundi 9 novembre : Brumaire, Berlin et Apollinaire</title>
-   <description>Conférence sociale sur les salaires, Eisenkot chargé de former un gouvernement, séisme au Japon, Dana White, Apple et Singapour, enquête chez Nvidia ; intentions « si… alors », Hangzhou et son lac de l'Ouest, les applis chinoises anti-achats compulsifs, Apollinaire, le 18 Brumaire et la chute du mur de Berlin.</description>
-   <itunes:summary>Conférence sociale sur les salaires, Eisenkot chargé de former un gouvernement, séisme au Japon, Dana White, Apple et Singapour, enquête chez Nvidia ; intentions « si… alors », Hangzhou et son lac de l'Ouest, les applis chinoises anti-achats compulsifs, Apollinaire, le 18 Brumaire et la chute du mur de Berlin.</itunes:summary>
-   <enclosure url="https://k95hjfrvg2-del.github.io/le-petit-matin/episodes/2026-11-09.mp3" length="3183405" type="audio/mpeg"/>
-   <guid isPermaLink="false">le-petit-matin-2026-11-09</guid>
-   <pubDate>Mon, 09 Nov 2026 05:00:00 +0000</pubDate>
-   <itunes:duration>398</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
   </item>
