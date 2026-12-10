@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-10",
+  "title": "Jeudi 10 décembre : la Fed et le mont Kōya",
+  "summary": "Croissance française revue à la baisse, hausse de taux de la Fed, panne mondiale chez Apple, la fenêtre de Johari, le mont Kōya, le mot de l'année au Japon, Beaumarchais, l'élection de Louis-Napoléon en 1848 et la Déclaration des droits de l'homme.",
+  "bytes": 3170925,
+  "duration": 396
+ },
+ {
   "date": "2026-12-09",
   "title": "Mercredi 9 décembre : la glace et la laïcité",
   "summary": "Un 49.3 sur la Sécu, l'AfD à la tête d'un Land, les exportations chinoises, Ocasio-Cortez vise le Sénat, l'iPhone à crédit et Samsung ; la mission à durée définie ; Harbin et ses lanternes de glace ; les fêtes sans alcool des jeunes Coréens ; Victor Hugo ; la loi de 1905 ; la souris d'Engelbart.",
@@ -201,12 +208,5 @@
   "summary": "Cyberattaques iraniennes contre des supermarchés, les pourparlers d'Abu Dhabi, le vice-président indonésien démissionnaire, Hegseth et la Chambre, la panne iCloud et le Pixel Drop ; le vrai avocat du diable, Malacca en Malaisie, la Recoverynomics coréenne, Stendhal, l'armistice de 1918 et le pacte du Mayflower.",
   "bytes": 3004269,
   "duration": 376
- },
- {
-  "date": "2026-11-10",
-  "title": "Mardi 10 novembre : Smic, Hué et Livingstone",
-  "summary": "Le Smic et la CGT, les pourparlers d'Abu Dhabi, la consommation japonaise, Trump et l'immigration, Apple HomeView et Meta ; un protocole de décision de Kahneman, Hué au Vietnam, le milliard de Lemon, Descartes, la mort du général de Gaulle et la rencontre Stanley–Livingstone.",
-  "bytes": 3117549,
-  "duration": 390
  }
 ]
