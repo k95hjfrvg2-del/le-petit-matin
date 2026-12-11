@@ -13,7 +13,18 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <itunes:owner><itunes:name>Petit Matin Good Vibes</itunes:name><itunes:email>podcast@users.noreply.github.com</itunes:email></itunes:owner>
-  <lastBuildDate>Thu, 10 Dec 2026 04:59:03 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 05:01:03 +0000</lastBuildDate>
+  <item>
+   <title>Vendredi 11 décembre : un roi renonce par amour</title>
+   <description>Censure à l'Assemblée, Eisenkot investi en Israël, destitution historique à Séoul, Kash Patel à Moscou, Apple contre l'amende Spotify, Jensen Huang à un dollar ; la liste des choses à arrêter, le Hagoita-ichi d'Asakusa, la brique de compagnie chinoise, La Rochefoucauld, Louis XVI devant la Convention et l'abdication d'Édouard VIII.</description>
+   <itunes:summary>Censure à l'Assemblée, Eisenkot investi en Israël, destitution historique à Séoul, Kash Patel à Moscou, Apple contre l'amende Spotify, Jensen Huang à un dollar ; la liste des choses à arrêter, le Hagoita-ichi d'Asakusa, la brique de compagnie chinoise, La Rochefoucauld, Louis XVI devant la Convention et l'abdication d'Édouard VIII.</itunes:summary>
+   <enclosure url="https://k95hjfrvg2-del.github.io/le-petit-matin/episodes/2026-12-11.mp3" length="3089133" type="audio/mpeg"/>
+   <guid isPermaLink="false">le-petit-matin-2026-12-11</guid>
+   <pubDate>Fri, 11 Dec 2026 05:00:00 +0000</pubDate>
+   <itunes:duration>386</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Jeudi 10 décembre : la Fed et le mont Kōya</title>
    <description>Croissance française revue à la baisse, hausse de taux de la Fed, panne mondiale chez Apple, la fenêtre de Johari, le mont Kōya, le mot de l'année au Japon, Beaumarchais, l'élection de Louis-Napoléon en 1848 et la Déclaration des droits de l'homme.</description>
@@ -330,17 +341,6 @@
    <guid isPermaLink="false">le-petit-matin-2026-11-12</guid>
    <pubDate>Thu, 12 Nov 2026 05:00:00 +0000</pubDate>
    <itunes:duration>367</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-  </item>
-  <item>
-   <title>Mercredi 11 novembre : Armistice, Malacca et Mayflower</title>
-   <description>Cyberattaques iraniennes contre des supermarchés, les pourparlers d'Abu Dhabi, le vice-président indonésien démissionnaire, Hegseth et la Chambre, la panne iCloud et le Pixel Drop ; le vrai avocat du diable, Malacca en Malaisie, la Recoverynomics coréenne, Stendhal, l'armistice de 1918 et le pacte du Mayflower.</description>
-   <itunes:summary>Cyberattaques iraniennes contre des supermarchés, les pourparlers d'Abu Dhabi, le vice-président indonésien démissionnaire, Hegseth et la Chambre, la panne iCloud et le Pixel Drop ; le vrai avocat du diable, Malacca en Malaisie, la Recoverynomics coréenne, Stendhal, l'armistice de 1918 et le pacte du Mayflower.</itunes:summary>
-   <enclosure url="https://k95hjfrvg2-del.github.io/le-petit-matin/episodes/2026-11-11.mp3" length="3004269" type="audio/mpeg"/>
-   <guid isPermaLink="false">le-petit-matin-2026-11-11</guid>
-   <pubDate>Wed, 11 Nov 2026 05:00:00 +0000</pubDate>
-   <itunes:duration>376</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
   </item>
