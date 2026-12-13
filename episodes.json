@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-13",
+  "title": "Dimanche 13 décembre : Henri IV, Macao et Tasman",
+  "summary": "Trêve des fêtes en Ukraine, grève levée chez Air France, G20 à Miami, Apple à Berlin, la question « Et quoi d'autre ? », Macao et ses tartes aux œufs, la Chine qui ralentit, Sully, la naissance d'Henri IV et Abel Tasman en Nouvelle-Zélande.",
+  "bytes": 3093357,
+  "duration": 387
+ },
+ {
   "date": "2026-12-12",
   "title": "Samedi 12 décembre : Flaubert, Marconi et biryani",
   "summary": "Censure rejetée, Kospi en chute, shutdown évité, Apple en rouge et Nvidia ; la loi de Parkinson ; Hanoï ; le biryani au Japon ; Madame de Sévigné ; naissance de Flaubert ; premier signal radio transatlantique de Marconi.",
@@ -201,12 +208,5 @@
   "summary": "Chômage en France, Européens aux négociations sur l'Ukraine, Takaichi en Chine, ciel américain paralysé, le roi Charles sur Apple Music et la panne Microsoft ; l'enquête humble d'Edgar Schein, l'île sacrée de Miyajima, l'homme aux écharpes de Séoul, Musset, la naissance de Monet et le tour du monde de Nellie Bly.",
   "bytes": 3071469,
   "duration": 384
- },
- {
-  "date": "2026-11-13",
-  "title": "Vendredi 13 novembre : hélicoptère, Fantasia et Jeju",
-  "summary": "Relance agricole, Ormuz, Indonésie, Trump et l'Iran, sorties Apple, départ de Jensen Huang chez Nvidia ; le feedforward de Marshall Goldsmith ; les coutumes de Jeju ; une école chinoise pour les écritures oubliées ; Rabelais ; le vol de Paul Cornu en 1907 ; la première de Fantasia.",
-  "bytes": 3050349,
-  "duration": 381
  }
 ]

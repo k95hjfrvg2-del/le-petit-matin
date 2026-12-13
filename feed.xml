@@ -13,7 +13,18 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <itunes:owner><itunes:name>Petit Matin Good Vibes</itunes:name><itunes:email>podcast@users.noreply.github.com</itunes:email></itunes:owner>
-  <lastBuildDate>Sat, 12 Dec 2026 04:47:42 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 05:01:00 +0000</lastBuildDate>
+  <item>
+   <title>Dimanche 13 décembre : Henri IV, Macao et Tasman</title>
+   <description>Trêve des fêtes en Ukraine, grève levée chez Air France, G20 à Miami, Apple à Berlin, la question « Et quoi d'autre ? », Macao et ses tartes aux œufs, la Chine qui ralentit, Sully, la naissance d'Henri IV et Abel Tasman en Nouvelle-Zélande.</description>
+   <itunes:summary>Trêve des fêtes en Ukraine, grève levée chez Air France, G20 à Miami, Apple à Berlin, la question « Et quoi d'autre ? », Macao et ses tartes aux œufs, la Chine qui ralentit, Sully, la naissance d'Henri IV et Abel Tasman en Nouvelle-Zélande.</itunes:summary>
+   <enclosure url="https://k95hjfrvg2-del.github.io/le-petit-matin/episodes/2026-12-13.mp3" length="3093357" type="audio/mpeg"/>
+   <guid isPermaLink="false">le-petit-matin-2026-12-13</guid>
+   <pubDate>Sun, 13 Dec 2026 05:00:00 +0000</pubDate>
+   <itunes:duration>387</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Samedi 12 décembre : Flaubert, Marconi et biryani</title>
    <description>Censure rejetée, Kospi en chute, shutdown évité, Apple en rouge et Nvidia ; la loi de Parkinson ; Hanoï ; le biryani au Japon ; Madame de Sévigné ; naissance de Flaubert ; premier signal radio transatlantique de Marconi.</description>
@@ -330,17 +341,6 @@
    <guid isPermaLink="false">le-petit-matin-2026-11-14</guid>
    <pubDate>Sat, 14 Nov 2026 05:00:00 +0000</pubDate>
    <itunes:duration>384</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-  </item>
-  <item>
-   <title>Vendredi 13 novembre : hélicoptère, Fantasia et Jeju</title>
-   <description>Relance agricole, Ormuz, Indonésie, Trump et l'Iran, sorties Apple, départ de Jensen Huang chez Nvidia ; le feedforward de Marshall Goldsmith ; les coutumes de Jeju ; une école chinoise pour les écritures oubliées ; Rabelais ; le vol de Paul Cornu en 1907 ; la première de Fantasia.</description>
-   <itunes:summary>Relance agricole, Ormuz, Indonésie, Trump et l'Iran, sorties Apple, départ de Jensen Huang chez Nvidia ; le feedforward de Marshall Goldsmith ; les coutumes de Jeju ; une école chinoise pour les écritures oubliées ; Rabelais ; le vol de Paul Cornu en 1907 ; la première de Fantasia.</itunes:summary>
-   <enclosure url="https://k95hjfrvg2-del.github.io/le-petit-matin/episodes/2026-11-13.mp3" length="3050349" type="audio/mpeg"/>
-   <guid isPermaLink="false">le-petit-matin-2026-11-13</guid>
-   <pubDate>Fri, 13 Nov 2026 05:00:00 +0000</pubDate>
-   <itunes:duration>381</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
   </item>
