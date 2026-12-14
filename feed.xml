@@ -13,7 +13,18 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <itunes:owner><itunes:name>Petit Matin Good Vibes</itunes:name><itunes:email>podcast@users.noreply.github.com</itunes:email></itunes:owner>
-  <lastBuildDate>Sun, 13 Dec 2026 05:01:00 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 05:03:27 +0000</lastBuildDate>
+  <item>
+   <title>Lundi 14 décembre : du pôle Sud à Xi'an</title>
+   <description>Censure à l'Assemblée, deuil en Serbie, moral record au Japon, G20 à Doral, l'année géante d'Apple et les lunettes de Google ; l'effet Ringelmann, Xi'an et sa soupe à émietter, le baseball coréen, La Bruyère, Nostradamus et Amundsen au pôle Sud.</description>
+   <itunes:summary>Censure à l'Assemblée, deuil en Serbie, moral record au Japon, G20 à Doral, l'année géante d'Apple et les lunettes de Google ; l'effet Ringelmann, Xi'an et sa soupe à émietter, le baseball coréen, La Bruyère, Nostradamus et Amundsen au pôle Sud.</itunes:summary>
+   <enclosure url="https://k95hjfrvg2-del.github.io/le-petit-matin/episodes/2026-12-14.mp3" length="3167277" type="audio/mpeg"/>
+   <guid isPermaLink="false">le-petit-matin-2026-12-14</guid>
+   <pubDate>Mon, 14 Dec 2026 05:00:00 +0000</pubDate>
+   <itunes:duration>396</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Dimanche 13 décembre : Henri IV, Macao et Tasman</title>
    <description>Trêve des fêtes en Ukraine, grève levée chez Air France, G20 à Miami, Apple à Berlin, la question « Et quoi d'autre ? », Macao et ses tartes aux œufs, la Chine qui ralentit, Sully, la naissance d'Henri IV et Abel Tasman en Nouvelle-Zélande.</description>
@@ -329,17 +340,6 @@
    <enclosure url="https://k95hjfrvg2-del.github.io/le-petit-matin/episodes/2026-11-15.mp3" length="3071469" type="audio/mpeg"/>
    <guid isPermaLink="false">le-petit-matin-2026-11-15</guid>
    <pubDate>Sun, 15 Nov 2026 05:00:00 +0000</pubDate>
-   <itunes:duration>384</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-  </item>
-  <item>
-   <title>Samedi 14 novembre : Monet, Miyajima et Nellie Bly</title>
-   <description>Chômage en France, Européens aux négociations sur l'Ukraine, Takaichi en Chine, ciel américain paralysé, le roi Charles sur Apple Music et la panne Microsoft ; l'enquête humble d'Edgar Schein, l'île sacrée de Miyajima, l'homme aux écharpes de Séoul, Musset, la naissance de Monet et le tour du monde de Nellie Bly.</description>
-   <itunes:summary>Chômage en France, Européens aux négociations sur l'Ukraine, Takaichi en Chine, ciel américain paralysé, le roi Charles sur Apple Music et la panne Microsoft ; l'enquête humble d'Edgar Schein, l'île sacrée de Miyajima, l'homme aux écharpes de Séoul, Musset, la naissance de Monet et le tour du monde de Nellie Bly.</itunes:summary>
-   <enclosure url="https://k95hjfrvg2-del.github.io/le-petit-matin/episodes/2026-11-14.mp3" length="3071469" type="audio/mpeg"/>
-   <guid isPermaLink="false">le-petit-matin-2026-11-14</guid>
-   <pubDate>Sat, 14 Nov 2026 05:00:00 +0000</pubDate>
    <itunes:duration>384</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
