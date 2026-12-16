@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-16",
+  "title": "Mercredi 16 décembre : adieu au ticket en carton",
+  "summary": "Fin du ticket de métro parisien, trêve de Noël en Ukraine, accord Inde–États-Unis, Wall Street en repli, Mac mini texans, le test de la une de Warren Buffett, la forteresse de Suwon, les petits concours chinois, Joseph Joubert, Henri VI sacré à Paris et la Boston Tea Party.",
+  "bytes": 3214701,
+  "duration": 402
+ },
+ {
   "date": "2026-12-15",
   "title": "Mardi 15 décembre : Napoléon rentre à Paris",
   "summary": "Censure rejetée, Ormuz, séisme au Gansu, dîner Trump-Xi, iOS 27.3 et Nvidia ; la loi de Goodhart ; Ayutthaya ; le kanji de l'année ; Chateaubriand ; le retour des cendres ; Zamenhof et l'espéranto.",
@@ -201,12 +208,5 @@
   "summary": "Grève pour les salaires en France, l'Estonie ferme sa frontière, sommet de l'ASEAN à Manille, rencontre Trump-Xi-Poutine, Apple News+ au Royaume-Uni et Gemini sur CarPlay ; le un-deux-quatre-tous, Suzhou et son crabe chevelu, les Coréens qui s'allongent ensemble, Baudelaire, Arcole et l'avènement d'Élisabeth Ire.",
   "bytes": 3258285,
   "duration": 407
- },
- {
-  "date": "2026-11-16",
-  "title": "Lundi 16 novembre : la brique et le sultan",
-  "summary": "Le coût record des dégradations en France, Prague dans la rue, un tricheur à l'IA en Corée, Starship rattrapé au vol, les lunettes d'Apple et l'amende de Meta ; l'emploi du temps du créateur selon Paul Graham, Yogyakarta, les briques moussues de Chine, Flaubert, Philippe V roi d'Espagne et la naissance de l'Unesco à Londres.",
-  "bytes": 3445869,
-  "duration": 431
  }
 ]
