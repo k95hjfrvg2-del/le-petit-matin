@@ -13,7 +13,18 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <itunes:owner><itunes:name>Petit Matin Good Vibes</itunes:name><itunes:email>podcast@users.noreply.github.com</itunes:email></itunes:owner>
-  <lastBuildDate>Wed, 16 Dec 2026 04:57:01 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 05:00:15 +0000</lastBuildDate>
+  <item>
+   <title>Jeudi 17 décembre : le dieu nocturne de Nara</title>
+   <description>Budgets et 49.3, prisonniers échangés, sommet Lee-Trump, Cour suprême, Apple Home Collection, amende record de Google, la boucle OODA, la On-matsuri de Nara, les roulés à la meringue de Séoul, du Bellay, Louis XVI reconnaît les États-Unis et le premier vol des frères Wright.</description>
+   <itunes:summary>Budgets et 49.3, prisonniers échangés, sommet Lee-Trump, Cour suprême, Apple Home Collection, amende record de Google, la boucle OODA, la On-matsuri de Nara, les roulés à la meringue de Séoul, du Bellay, Louis XVI reconnaît les États-Unis et le premier vol des frères Wright.</itunes:summary>
+   <enclosure url="https://k95hjfrvg2-del.github.io/le-petit-matin/episodes/2026-12-17.mp3" length="3043821" type="audio/mpeg"/>
+   <guid isPermaLink="false">le-petit-matin-2026-12-17</guid>
+   <pubDate>Thu, 17 Dec 2026 05:00:00 +0000</pubDate>
+   <itunes:duration>380</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Mercredi 16 décembre : adieu au ticket en carton</title>
    <description>Fin du ticket de métro parisien, trêve de Noël en Ukraine, accord Inde–États-Unis, Wall Street en repli, Mac mini texans, le test de la une de Warren Buffett, la forteresse de Suwon, les petits concours chinois, Joseph Joubert, Henri VI sacré à Paris et la Boston Tea Party.</description>
@@ -330,17 +341,6 @@
    <guid isPermaLink="false">le-petit-matin-2026-11-18</guid>
    <pubDate>Wed, 18 Nov 2026 05:00:00 +0000</pubDate>
    <itunes:duration>398</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-  </item>
-  <item>
-   <title>Mardi 17 novembre : deux Élisabeth et une grève</title>
-   <description>Grève pour les salaires en France, l'Estonie ferme sa frontière, sommet de l'ASEAN à Manille, rencontre Trump-Xi-Poutine, Apple News+ au Royaume-Uni et Gemini sur CarPlay ; le un-deux-quatre-tous, Suzhou et son crabe chevelu, les Coréens qui s'allongent ensemble, Baudelaire, Arcole et l'avènement d'Élisabeth Ire.</description>
-   <itunes:summary>Grève pour les salaires en France, l'Estonie ferme sa frontière, sommet de l'ASEAN à Manille, rencontre Trump-Xi-Poutine, Apple News+ au Royaume-Uni et Gemini sur CarPlay ; le un-deux-quatre-tous, Suzhou et son crabe chevelu, les Coréens qui s'allongent ensemble, Baudelaire, Arcole et l'avènement d'Élisabeth Ire.</itunes:summary>
-   <enclosure url="https://k95hjfrvg2-del.github.io/le-petit-matin/episodes/2026-11-17.mp3" length="3258285" type="audio/mpeg"/>
-   <guid isPermaLink="false">le-petit-matin-2026-11-17</guid>
-   <pubDate>Tue, 17 Nov 2026 05:00:00 +0000</pubDate>
-   <itunes:duration>407</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
   </item>
