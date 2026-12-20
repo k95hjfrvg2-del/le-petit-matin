@@ -13,7 +13,18 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <itunes:owner><itunes:name>Petit Matin Good Vibes</itunes:name><itunes:email>podcast@users.noreply.github.com</itunes:email></itunes:owner>
-  <lastBuildDate>Sat, 19 Dec 2026 05:00:10 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 05:03:23 +0000</lastBuildDate>
+  <item>
+   <title>Dimanche 20 décembre : la nuit la plus longue</title>
+   <description>La vie chère dans la rue, la fin de la Finul, Trump et Séoul, iOS 27.3 et Samsung au Texas ; demander conseil plutôt qu'un feedback ; le solstice à Hong Kong ; les mini-sapins coréens ; Rousseau ; l'abolition à La Réunion ; la rançon de Richard Cœur de Lion.</description>
+   <itunes:summary>La vie chère dans la rue, la fin de la Finul, Trump et Séoul, iOS 27.3 et Samsung au Texas ; demander conseil plutôt qu'un feedback ; le solstice à Hong Kong ; les mini-sapins coréens ; Rousseau ; l'abolition à La Réunion ; la rançon de Richard Cœur de Lion.</itunes:summary>
+   <enclosure url="https://k95hjfrvg2-del.github.io/le-petit-matin/episodes/2026-12-20.mp3" length="3244845" type="audio/mpeg"/>
+   <guid isPermaLink="false">le-petit-matin-2026-12-20</guid>
+   <pubDate>Sun, 20 Dec 2026 05:00:00 +0000</pubDate>
+   <itunes:duration>406</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Samedi 19 décembre : Piaf, Dickens et Shirakawa-gō</title>
    <description>Budget adopté, amende record pour TikTok, Sara Duterte destituée, Mangione condamné, Apple et ses deux dollars, le Braintrust de Pixar, Shirakawa-gō sous la neige, le Chinamaxxing, Paul Valéry, la naissance d'Édith Piaf et le Chant de Noël de Dickens.</description>
@@ -330,17 +341,6 @@
    <guid isPermaLink="false">le-petit-matin-2026-11-21</guid>
    <pubDate>Sat, 21 Nov 2026 05:00:00 +0000</pubDate>
    <itunes:duration>359</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-  </item>
-  <item>
-   <title>Vendredi 20 novembre : trois singes et Nuremberg</title>
-   <description>Budget au Sénat, génocide des Rohingya jugé à La Haye, sommet de Shenzhen, Hakeem Jeffries, fin des forums d'Apple et Gemini chez Google ; le keeper test de Netflix ; Nikkō ; les kits de sauna des jeunes Coréens ; Edmond Rostand ; le second traité de Paris de 1815 et l'ouverture du procès de Nuremberg.</description>
-   <itunes:summary>Budget au Sénat, génocide des Rohingya jugé à La Haye, sommet de Shenzhen, Hakeem Jeffries, fin des forums d'Apple et Gemini chez Google ; le keeper test de Netflix ; Nikkō ; les kits de sauna des jeunes Coréens ; Edmond Rostand ; le second traité de Paris de 1815 et l'ouverture du procès de Nuremberg.</itunes:summary>
-   <enclosure url="https://k95hjfrvg2-del.github.io/le-petit-matin/episodes/2026-11-20.mp3" length="3125421" type="audio/mpeg"/>
-   <guid isPermaLink="false">le-petit-matin-2026-11-20</guid>
-   <pubDate>Fri, 20 Nov 2026 05:00:00 +0000</pubDate>
-   <itunes:duration>391</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
   </item>
