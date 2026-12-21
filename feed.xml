@@ -13,7 +13,18 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <itunes:owner><itunes:name>Petit Matin Good Vibes</itunes:name><itunes:email>podcast@users.noreply.github.com</itunes:email></itunes:owner>
-  <lastBuildDate>Sun, 20 Dec 2026 05:03:23 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 04:59:54 +0000</lastBuildDate>
+  <item>
+   <title>Lundi 21 décembre : six tâches et mots croisés</title>
+   <description>Les dates de la présidentielle, Barrot en Israël, les taux chinois, la loi Epstein, Siri et Huawei ; la méthode Ivy Lee ; Kōchi et ses coupes à saké ; les chaussettes Family Mart ; Musset ; l'élection de De Gaulle en 1958 et les premiers mots croisés.</description>
+   <itunes:summary>Les dates de la présidentielle, Barrot en Israël, les taux chinois, la loi Epstein, Siri et Huawei ; la méthode Ivy Lee ; Kōchi et ses coupes à saké ; les chaussettes Family Mart ; Musset ; l'élection de De Gaulle en 1958 et les premiers mots croisés.</itunes:summary>
+   <enclosure url="https://k95hjfrvg2-del.github.io/le-petit-matin/episodes/2026-12-21.mp3" length="3237741" type="audio/mpeg"/>
+   <guid isPermaLink="false">le-petit-matin-2026-12-21</guid>
+   <pubDate>Mon, 21 Dec 2026 05:00:00 +0000</pubDate>
+   <itunes:duration>405</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Dimanche 20 décembre : la nuit la plus longue</title>
    <description>La vie chère dans la rue, la fin de la Finul, Trump et Séoul, iOS 27.3 et Samsung au Texas ; demander conseil plutôt qu'un feedback ; le solstice à Hong Kong ; les mini-sapins coréens ; Rousseau ; l'abolition à La Réunion ; la rançon de Richard Cœur de Lion.</description>
@@ -330,17 +341,6 @@
    <guid isPermaLink="false">le-petit-matin-2026-11-22</guid>
    <pubDate>Sun, 22 Nov 2026 05:00:00 +0000</pubDate>
    <itunes:duration>386</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-  </item>
-  <item>
-   <title>Samedi 21 novembre : ballons, phonographe et kopi</title>
-   <description>Airbnb et les corvées, jeunesse UE–Royaume-Uni, inflation japonaise, Iran au Sénat, l'iPhone à 57 % aux États-Unis, le Pixel 11 ; le « j'ai l'intention de » de David Marquet ; les hawker centres de Singapour ; les culturistes de Fukuoka ; La Rochefoucauld ; la première montgolfière habitée ; le phonographe d'Edison.</description>
-   <itunes:summary>Airbnb et les corvées, jeunesse UE–Royaume-Uni, inflation japonaise, Iran au Sénat, l'iPhone à 57 % aux États-Unis, le Pixel 11 ; le « j'ai l'intention de » de David Marquet ; les hawker centres de Singapour ; les culturistes de Fukuoka ; La Rochefoucauld ; la première montgolfière habitée ; le phonographe d'Edison.</itunes:summary>
-   <enclosure url="https://k95hjfrvg2-del.github.io/le-petit-matin/episodes/2026-11-21.mp3" length="2868717" type="audio/mpeg"/>
-   <guid isPermaLink="false">le-petit-matin-2026-11-21</guid>
-   <pubDate>Sat, 21 Nov 2026 05:00:00 +0000</pubDate>
-   <itunes:duration>359</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
   </item>
