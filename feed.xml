@@ -13,7 +13,18 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <itunes:owner><itunes:name>Petit Matin Good Vibes</itunes:name><itunes:email>podcast@users.noreply.github.com</itunes:email></itunes:owner>
-  <lastBuildDate>Wed, 23 Dec 2026 05:03:54 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 05:09:37 +0000</lastBuildDate>
+  <item>
+   <title>Jeudi 24 décembre : la trêve de Noël</title>
+   <description>Trêve Russie-Ukraine, emprunt record de la France, budget japonais, adieu à Clint Eastwood, mise à jour iPhone et Pixel plus chers ; hansei chez Toyota ; Quanzhou et ses couronnes de fleurs ; le gâteau de Noël japonais ; Ronsard ; la machine infernale de la rue Saint-Nicaise ; la trêve de Noël de 1914.</description>
+   <itunes:summary>Trêve Russie-Ukraine, emprunt record de la France, budget japonais, adieu à Clint Eastwood, mise à jour iPhone et Pixel plus chers ; hansei chez Toyota ; Quanzhou et ses couronnes de fleurs ; le gâteau de Noël japonais ; Ronsard ; la machine infernale de la rue Saint-Nicaise ; la trêve de Noël de 1914.</itunes:summary>
+   <enclosure url="https://k95hjfrvg2-del.github.io/le-petit-matin/episodes/2026-12-24.mp3" length="3168045" type="audio/mpeg"/>
+   <guid isPermaLink="false">le-petit-matin-2026-12-24</guid>
+   <pubDate>Thu, 24 Dec 2026 05:00:00 +0000</pubDate>
+   <itunes:duration>396</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Mercredi 23 décembre : la monnaie commune d'avant l'euro</title>
    <description>Canal+ et la TVA, une femme à l'ONU par intérim, crise politique en Malaisie, grève des infirmières face à l'IA, Apple en Corée, Nvidia ; l'effet Zeigarnik avant les vacances, Okinawa, l'hiver trop doux en Corée, Jules Renard, l'Union latine de 1865 et le transistor.</description>
@@ -330,17 +341,6 @@
    <guid isPermaLink="false">le-petit-matin-2026-11-25</guid>
    <pubDate>Wed, 25 Nov 2026 05:00:00 +0000</pubDate>
    <itunes:duration>385</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-  </item>
-  <item>
-   <title>Mardi 24 novembre : Delphi, Lijiang et Darwin</title>
-   <description>Les six infos du jour (voitures chinoises en France, frappes ukrainiennes lointaines, une femme à la tête du renseignement sud-coréen, retour de Jensen Huang chez Nvidia, les Apple de début 2027, la marque OSTA de Huawei), la méthode Delphi, Lijiang et les Naxi, le sushi selon les Japonais, Dumas, le calendrier républicain et L'Origine des espèces.</description>
-   <itunes:summary>Les six infos du jour (voitures chinoises en France, frappes ukrainiennes lointaines, une femme à la tête du renseignement sud-coréen, retour de Jensen Huang chez Nvidia, les Apple de début 2027, la marque OSTA de Huawei), la méthode Delphi, Lijiang et les Naxi, le sushi selon les Japonais, Dumas, le calendrier républicain et L'Origine des espèces.</itunes:summary>
-   <enclosure url="https://k95hjfrvg2-del.github.io/le-petit-matin/episodes/2026-11-24.mp3" length="3014829" type="audio/mpeg"/>
-   <guid isPermaLink="false">le-petit-matin-2026-11-24</guid>
-   <pubDate>Tue, 24 Nov 2026 05:00:00 +0000</pubDate>
-   <itunes:duration>377</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
   </item>
