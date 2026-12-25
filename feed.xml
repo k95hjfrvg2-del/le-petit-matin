@@ -13,7 +13,18 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <itunes:owner><itunes:name>Petit Matin Good Vibes</itunes:name><itunes:email>podcast@users.noreply.github.com</itunes:email></itunes:owner>
-  <lastBuildDate>Thu, 24 Dec 2026 05:09:37 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 05:16:21 +0000</lastBuildDate>
+  <item>
+   <title>Vendredi 25 décembre : Noël, couronnement et pierre volée</title>
+   <description>Noël et anniversaire de François, présidentielle avancée, messe du pape, Malaisie, tempête aux États-Unis, MacBook Pro tactile, Nvidia et SpaceX, la ligne de flottaison de Bill Gore, Noël à Calcutta, les concerts en Chine, Claudel, le couronnement de Guillaume le Conquérant et la pierre de Scone.</description>
+   <itunes:summary>Noël et anniversaire de François, présidentielle avancée, messe du pape, Malaisie, tempête aux États-Unis, MacBook Pro tactile, Nvidia et SpaceX, la ligne de flottaison de Bill Gore, Noël à Calcutta, les concerts en Chine, Claudel, le couronnement de Guillaume le Conquérant et la pierre de Scone.</itunes:summary>
+   <enclosure url="https://k95hjfrvg2-del.github.io/le-petit-matin/episodes/2026-12-25.mp3" length="3253869" type="audio/mpeg"/>
+   <guid isPermaLink="false">le-petit-matin-2026-12-25</guid>
+   <pubDate>Fri, 25 Dec 2026 05:00:00 +0000</pubDate>
+   <itunes:duration>407</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Jeudi 24 décembre : la trêve de Noël</title>
    <description>Trêve Russie-Ukraine, emprunt record de la France, budget japonais, adieu à Clint Eastwood, mise à jour iPhone et Pixel plus chers ; hansei chez Toyota ; Quanzhou et ses couronnes de fleurs ; le gâteau de Noël japonais ; Ronsard ; la machine infernale de la rue Saint-Nicaise ; la trêve de Noël de 1914.</description>
@@ -330,17 +341,6 @@
    <guid isPermaLink="false">le-petit-matin-2026-11-26</guid>
    <pubDate>Thu, 26 Nov 2026 05:00:00 +0000</pubDate>
    <itunes:duration>383</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-  </item>
-  <item>
-   <title>Mercredi 25 novembre : Sainte-Catherine et Souricière</title>
-   <description>Sainte-Catherine, Sénat et retraites, Birmanie, Taïwan, Iowa, Apple et RED, Xiaomi, les six chapeaux de De Bono, le kimjang à Séoul, les tenues jetables en Chine, Courteline, la Blanche-Nef et La Souricière d'Agatha Christie.</description>
-   <itunes:summary>Sainte-Catherine, Sénat et retraites, Birmanie, Taïwan, Iowa, Apple et RED, Xiaomi, les six chapeaux de De Bono, le kimjang à Séoul, les tenues jetables en Chine, Courteline, la Blanche-Nef et La Souricière d'Agatha Christie.</itunes:summary>
-   <enclosure url="https://k95hjfrvg2-del.github.io/le-petit-matin/episodes/2026-11-25.mp3" length="3076845" type="audio/mpeg"/>
-   <guid isPermaLink="false">le-petit-matin-2026-11-25</guid>
-   <pubDate>Wed, 25 Nov 2026 05:00:00 +0000</pubDate>
-   <itunes:duration>385</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
   </item>
