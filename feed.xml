@@ -13,7 +13,18 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <itunes:owner><itunes:name>Petit Matin Good Vibes</itunes:name><itunes:email>podcast@users.noreply.github.com</itunes:email></itunes:owner>
-  <lastBuildDate>Fri, 25 Dec 2026 05:16:21 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 05:14:48 +0000</lastBuildDate>
+  <item>
+   <title>Samedi 26 décembre : fromages, drones et radium</title>
+   <description>Bonne fête aux Étienne et Boxing Day ; fromages français et Farm Bill, message de Noël du pape, inflation à Tokyo, puces américaines, fin d'iOS 26 et Huawei Nova 17 ; la règle 70-20-10 ; le Zenkō-ji de Nagano ; drones sur le fleuve Han ; Poincaré ; le radium des Curie ; le tsunami de 2004 et Tilly Smith.</description>
+   <itunes:summary>Bonne fête aux Étienne et Boxing Day ; fromages français et Farm Bill, message de Noël du pape, inflation à Tokyo, puces américaines, fin d'iOS 26 et Huawei Nova 17 ; la règle 70-20-10 ; le Zenkō-ji de Nagano ; drones sur le fleuve Han ; Poincaré ; le radium des Curie ; le tsunami de 2004 et Tilly Smith.</itunes:summary>
+   <enclosure url="https://k95hjfrvg2-del.github.io/le-petit-matin/episodes/2026-12-26.mp3" length="3322989" type="audio/mpeg"/>
+   <guid isPermaLink="false">le-petit-matin-2026-12-26</guid>
+   <pubDate>Sat, 26 Dec 2026 05:00:00 +0000</pubDate>
+   <itunes:duration>415</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Vendredi 25 décembre : Noël, couronnement et pierre volée</title>
    <description>Noël et anniversaire de François, présidentielle avancée, messe du pape, Malaisie, tempête aux États-Unis, MacBook Pro tactile, Nvidia et SpaceX, la ligne de flottaison de Bill Gore, Noël à Calcutta, les concerts en Chine, Claudel, le couronnement de Guillaume le Conquérant et la pierre de Scone.</description>
@@ -330,17 +341,6 @@
    <guid isPermaLink="false">le-petit-matin-2026-11-27</guid>
    <pubDate>Fri, 27 Nov 2026 05:00:00 +0000</pubDate>
    <itunes:duration>392</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-  </item>
-  <item>
-   <title>Jeudi 26 novembre : la Bérézina et Alice</title>
-   <description>Déficit français, mines à Ormuz, hausse des taux en Corée, Alaska, Apple contre Epic et Huawei condamné ; le Lean Coffee, Pingyao, le Dr Pepper au Japon, Alphonse Karr, la Bérézina et Alice au pays des merveilles.</description>
-   <itunes:summary>Déficit français, mines à Ormuz, hausse des taux en Corée, Alaska, Apple contre Epic et Huawei condamné ; le Lean Coffee, Pingyao, le Dr Pepper au Japon, Alphonse Karr, la Bérézina et Alice au pays des merveilles.</itunes:summary>
-   <enclosure url="https://k95hjfrvg2-del.github.io/le-petit-matin/episodes/2026-11-26.mp3" length="3064749" type="audio/mpeg"/>
-   <guid isPermaLink="false">le-petit-matin-2026-11-26</guid>
-   <pubDate>Thu, 26 Nov 2026 05:00:00 +0000</pubDate>
-   <itunes:duration>383</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
   </item>
