@@ -13,7 +13,18 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <itunes:owner><itunes:name>Petit Matin Good Vibes</itunes:name><itunes:email>podcast@users.noreply.github.com</itunes:email></itunes:owner>
-  <lastBuildDate>Sat, 26 Dec 2026 05:14:48 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 04:53:03 +0000</lastBuildDate>
+  <item>
+   <title>Dimanche 27 décembre : Pasteur, Bali et osechi</title>
+   <description>Le pic du Midi candidat à l'Unesco, Kyiv après la trêve, le Japon paie plus pour les troupes américaines, tension autour de Cuba, une mise à jour iPhone urgente, Microsoft fait payer l'IA ; les étapes de Tuckman, les offrandes de Bali, l'osechi qu'on achète, Pasteur né un 27 décembre et la naissance du FMI.</description>
+   <itunes:summary>Le pic du Midi candidat à l'Unesco, Kyiv après la trêve, le Japon paie plus pour les troupes américaines, tension autour de Cuba, une mise à jour iPhone urgente, Microsoft fait payer l'IA ; les étapes de Tuckman, les offrandes de Bali, l'osechi qu'on achète, Pasteur né un 27 décembre et la naissance du FMI.</itunes:summary>
+   <enclosure url="https://k95hjfrvg2-del.github.io/le-petit-matin/episodes/2026-12-27.mp3" length="3121389" type="audio/mpeg"/>
+   <guid isPermaLink="false">le-petit-matin-2026-12-27</guid>
+   <pubDate>Sun, 27 Dec 2026 05:00:00 +0000</pubDate>
+   <itunes:duration>390</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Samedi 26 décembre : fromages, drones et radium</title>
    <description>Bonne fête aux Étienne et Boxing Day ; fromages français et Farm Bill, message de Noël du pape, inflation à Tokyo, puces américaines, fin d'iOS 26 et Huawei Nova 17 ; la règle 70-20-10 ; le Zenkō-ji de Nagano ; drones sur le fleuve Han ; Poincaré ; le radium des Curie ; le tsunami de 2004 et Tilly Smith.</description>
@@ -330,17 +341,6 @@
    <guid isPermaLink="false">le-petit-matin-2026-11-28</guid>
    <pubDate>Sat, 28 Nov 2026 05:00:00 +0000</pubDate>
    <itunes:duration>377</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-  </item>
-  <item>
-   <title>Vendredi 27 novembre : Toulon, Nobel et Black Friday</title>
-   <description>Lisnard réélu chez les maires, Norse Atlantic à l'arrêt, paiements ASEAN+3, nouveaux droits de douane américains, Black Friday d'Apple et Huawei en Chine ; leadership situationnel ; Kochi au Kerala ; la renaissance d'une chanson coréenne ; Voltaire ; le sabordage de Toulon et le testament de Nobel.</description>
-   <itunes:summary>Lisnard réélu chez les maires, Norse Atlantic à l'arrêt, paiements ASEAN+3, nouveaux droits de douane américains, Black Friday d'Apple et Huawei en Chine ; leadership situationnel ; Kochi au Kerala ; la renaissance d'une chanson coréenne ; Voltaire ; le sabordage de Toulon et le testament de Nobel.</itunes:summary>
-   <enclosure url="https://k95hjfrvg2-del.github.io/le-petit-matin/episodes/2026-11-27.mp3" length="3139437" type="audio/mpeg"/>
-   <guid isPermaLink="false">le-petit-matin-2026-11-27</guid>
-   <pubDate>Fri, 27 Nov 2026 05:00:00 +0000</pubDate>
-   <itunes:duration>392</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
   </item>
