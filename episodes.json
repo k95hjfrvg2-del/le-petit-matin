@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-28",
+  "title": "Lundi 28 décembre : les Lumière et Neptune",
+  "summary": "Le BHV ferme, Beyrouth, le retour de Sheikh Hasina, un nor'easter, l'année boursière d'Apple et la mémoire de Samsung ; la revue hebdomadaire de David Allen ; Kamakura et le Nouvel An japonais ; le réveillon voyageur des jeunes Chinois ; Pascal ; la première séance Lumière ; Galilée et Neptune.",
+  "bytes": 3318381,
+  "duration": 415
+ },
+ {
   "date": "2026-12-27",
   "title": "Dimanche 27 décembre : Pasteur, Bali et osechi",
   "summary": "Le pic du Midi candidat à l'Unesco, Kyiv après la trêve, le Japon paie plus pour les troupes américaines, tension autour de Cuba, une mise à jour iPhone urgente, Microsoft fait payer l'IA ; les étapes de Tuckman, les offrandes de Bali, l'osechi qu'on achète, Pasteur né un 27 décembre et la naissance du FMI.",
@@ -201,12 +208,5 @@
   "summary": "L'Espagne vote, Taïwan élit ses maires, Apple contre OpenAI, le Bar Raiser d'Amazon, Hampi en Inde, les ramen libre-service de Harajuku, Montaigne, la mort de Philippe le Bel et la naissance de Pong.",
   "bytes": 2998509,
   "duration": 375
- },
- {
-  "date": "2026-11-28",
-  "title": "Samedi 28 novembre : fête de Chichibu et Royal Society",
-  "summary": "Violences contre les élus, sommet européen sans accord, inflation à Tokyo, Black Friday, MacBook Air et Xiaomi, l'inversion de Munger, la fête de nuit de Chichibu, rendez-vous porcelaine à Shanghai, Diderot, le traité de Versailles de 1787 et la naissance de la Royal Society.",
-  "bytes": 3015597,
-  "duration": 377
  }
 ]
