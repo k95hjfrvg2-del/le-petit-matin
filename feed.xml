@@ -13,7 +13,18 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <itunes:owner><itunes:name>Petit Matin Good Vibes</itunes:name><itunes:email>podcast@users.noreply.github.com</itunes:email></itunes:owner>
-  <lastBuildDate>Mon, 28 Dec 2026 05:12:45 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 04:57:46 +0000</lastBuildDate>
+  <item>
+   <title>Mardi 29 décembre : Pompadour, cafés et cloche de Séoul</title>
+   <description>Lecornu en Guyane, frappes américaines sur Cuba, Hasina refoulée, bombe météo sur la côte Est, Apple Watch et Samsung ; l'analyse de feedback de Drucker ; la cloche de Bosingak à Séoul ; les engouements coréens de 2026 ; Voltaire ; la naissance de Madame de Pompadour ; et Charles II contre les cafés de Londres.</description>
+   <itunes:summary>Lecornu en Guyane, frappes américaines sur Cuba, Hasina refoulée, bombe météo sur la côte Est, Apple Watch et Samsung ; l'analyse de feedback de Drucker ; la cloche de Bosingak à Séoul ; les engouements coréens de 2026 ; Voltaire ; la naissance de Madame de Pompadour ; et Charles II contre les cafés de Londres.</itunes:summary>
+   <enclosure url="https://k95hjfrvg2-del.github.io/le-petit-matin/episodes/2026-12-29.mp3" length="3246765" type="audio/mpeg"/>
+   <guid isPermaLink="false">le-petit-matin-2026-12-29</guid>
+   <pubDate>Tue, 29 Dec 2026 05:00:00 +0000</pubDate>
+   <itunes:duration>406</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Lundi 28 décembre : les Lumière et Neptune</title>
    <description>Le BHV ferme, Beyrouth, le retour de Sheikh Hasina, un nor'easter, l'année boursière d'Apple et la mémoire de Samsung ; la revue hebdomadaire de David Allen ; Kamakura et le Nouvel An japonais ; le réveillon voyageur des jeunes Chinois ; Pascal ; la première séance Lumière ; Galilée et Neptune.</description>
@@ -330,17 +341,6 @@
    <guid isPermaLink="false">le-petit-matin-2026-11-30</guid>
    <pubDate>Mon, 30 Nov 2026 05:00:00 +0000</pubDate>
    <itunes:duration>373</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-  </item>
-  <item>
-   <title>Dimanche 29 novembre : Pong, Templiers et Hampi</title>
-   <description>L'Espagne vote, Taïwan élit ses maires, Apple contre OpenAI, le Bar Raiser d'Amazon, Hampi en Inde, les ramen libre-service de Harajuku, Montaigne, la mort de Philippe le Bel et la naissance de Pong.</description>
-   <itunes:summary>L'Espagne vote, Taïwan élit ses maires, Apple contre OpenAI, le Bar Raiser d'Amazon, Hampi en Inde, les ramen libre-service de Harajuku, Montaigne, la mort de Philippe le Bel et la naissance de Pong.</itunes:summary>
-   <enclosure url="https://k95hjfrvg2-del.github.io/le-petit-matin/episodes/2026-11-29.mp3" length="2998509" type="audio/mpeg"/>
-   <guid isPermaLink="false">le-petit-matin-2026-11-29</guid>
-   <pubDate>Sun, 29 Nov 2026 05:00:00 +0000</pubDate>
-   <itunes:duration>375</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
   </item>

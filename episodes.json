@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-29",
+  "title": "Mardi 29 décembre : Pompadour, cafés et cloche de Séoul",
+  "summary": "Lecornu en Guyane, frappes américaines sur Cuba, Hasina refoulée, bombe météo sur la côte Est, Apple Watch et Samsung ; l'analyse de feedback de Drucker ; la cloche de Bosingak à Séoul ; les engouements coréens de 2026 ; Voltaire ; la naissance de Madame de Pompadour ; et Charles II contre les cafés de Londres.",
+  "bytes": 3246765,
+  "duration": 406
+ },
+ {
   "date": "2026-12-28",
   "title": "Lundi 28 décembre : les Lumière et Neptune",
   "summary": "Le BHV ferme, Beyrouth, le retour de Sheikh Hasina, un nor'easter, l'année boursière d'Apple et la mémoire de Samsung ; la revue hebdomadaire de David Allen ; Kamakura et le Nouvel An japonais ; le réveillon voyageur des jeunes Chinois ; Pascal ; la première séance Lumière ; Galilée et Neptune.",
@@ -201,12 +208,5 @@
   "summary": "L'Espagne bascule à droite, le budget au Sénat, Nvidia et Apple, la mode Hyunbaek core, Takayama, la Louisiane de 1803 et le premier match de football international.",
   "bytes": 2981997,
   "duration": 373
- },
- {
-  "date": "2026-11-29",
-  "title": "Dimanche 29 novembre : Pong, Templiers et Hampi",
-  "summary": "L'Espagne vote, Taïwan élit ses maires, Apple contre OpenAI, le Bar Raiser d'Amazon, Hampi en Inde, les ramen libre-service de Harajuku, Montaigne, la mort de Philippe le Bel et la naissance de Pong.",
-  "bytes": 2998509,
-  "duration": 375
  }
 ]
