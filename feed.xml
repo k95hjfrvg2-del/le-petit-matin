@@ -13,7 +13,18 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <itunes:owner><itunes:name>Petit Matin Good Vibes</itunes:name><itunes:email>podcast@users.noreply.github.com</itunes:email></itunes:owner>
-  <lastBuildDate>Tue, 29 Dec 2026 04:57:46 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 04:53:33 +0000</lastBuildDate>
+  <item>
+   <title>Mercredi 30 décembre : le jour qui n'existait pas</title>
+   <description>Paracétamol made in France, échange de prisonniers russo-ukrainiens, fuite de données en Corée, tempêtes en Californie, Apple face à Epic, Gemini piraté ; le pré-mortem ; Manille et le Rizal Day ; la folie des shokugan au Japon ; Alphonse Karr ; le congrès de Tours ; les Samoa sautent un jour.</description>
+   <itunes:summary>Paracétamol made in France, échange de prisonniers russo-ukrainiens, fuite de données en Corée, tempêtes en Californie, Apple face à Epic, Gemini piraté ; le pré-mortem ; Manille et le Rizal Day ; la folie des shokugan au Japon ; Alphonse Karr ; le congrès de Tours ; les Samoa sautent un jour.</itunes:summary>
+   <enclosure url="https://k95hjfrvg2-del.github.io/le-petit-matin/episodes/2026-12-30.mp3" length="3021549" type="audio/mpeg"/>
+   <guid isPermaLink="false">le-petit-matin-2026-12-30</guid>
+   <pubDate>Wed, 30 Dec 2026 05:00:00 +0000</pubDate>
+   <itunes:duration>378</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Mardi 29 décembre : Pompadour, cafés et cloche de Séoul</title>
    <description>Lecornu en Guyane, frappes américaines sur Cuba, Hasina refoulée, bombe météo sur la côte Est, Apple Watch et Samsung ; l'analyse de feedback de Drucker ; la cloche de Bosingak à Séoul ; les engouements coréens de 2026 ; Voltaire ; la naissance de Madame de Pompadour ; et Charles II contre les cafés de Londres.</description>
@@ -330,17 +341,6 @@
    <guid isPermaLink="false">le-petit-matin-2026-12-01</guid>
    <pubDate>Tue, 01 Dec 2026 05:00:00 +0000</pubDate>
    <itunes:duration>381</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-  </item>
-  <item>
-   <title>Lundi 30 novembre : la Saint-Andrew</title>
-   <description>L'Espagne bascule à droite, le budget au Sénat, Nvidia et Apple, la mode Hyunbaek core, Takayama, la Louisiane de 1803 et le premier match de football international.</description>
-   <itunes:summary>L'Espagne bascule à droite, le budget au Sénat, Nvidia et Apple, la mode Hyunbaek core, Takayama, la Louisiane de 1803 et le premier match de football international.</itunes:summary>
-   <enclosure url="https://k95hjfrvg2-del.github.io/le-petit-matin/episodes/2026-11-30.mp3" length="2981997" type="audio/mpeg"/>
-   <guid isPermaLink="false">le-petit-matin-2026-11-30</guid>
-   <pubDate>Mon, 30 Nov 2026 05:00:00 +0000</pubDate>
-   <itunes:duration>373</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
   </item>
