@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-31",
+  "title": "Jeudi 31 décembre : namahage et étoiles rallumées",
+  "summary": "Cyberattaques contre l'État, trêve en Ukraine, Taïwan, Cuba au Congrès, Apple et ses soldes japonaises, les puces de Google ; le mémo de six pages d'Amazon ; les namahage d'Oga ; le réveillon des jeunes Chinois ; Apollinaire ; la loi de 1913 sur les monuments historiques ; la Compagnie des Indes orientales.",
+  "bytes": 3013101,
+  "duration": 377
+ },
+ {
   "date": "2026-12-30",
   "title": "Mercredi 30 décembre : le jour qui n'existait pas",
   "summary": "Paracétamol made in France, échange de prisonniers russo-ukrainiens, fuite de données en Corée, tempêtes en Californie, Apple face à Epic, Gemini piraté ; le pré-mortem ; Manille et le Rizal Day ; la folie des shokugan au Japon ; Alphonse Karr ; le congrès de Tours ; les Samoa sautent un jour.",
@@ -201,12 +208,5 @@
   "summary": "Sarkozy condamné en appel, mines dans le détroit d'Ormuz, Kim Jong Un à Pékin, loi américaine sur les autorisations de projets, Siri et la presse, Tap to Share d'Android ; la règle du pic et de la fin ; le daikon-daki de Kyoto ; des bus devenus cafés en Chine ; Montesquieu ; Austerlitz ; la première pile atomique de Fermi.",
   "bytes": 3083565,
   "duration": 385
- },
- {
-  "date": "2026-12-01",
-  "title": "Mardi 1er décembre : le tunnel et le rouge",
-  "summary": "Récession en France, procès Duterte, Taïwan, Chambre américaine, Apple en (RED), les OKR, Lukang à Taïwan, le mot de l'année au Japon, Rivarol, la jonction du tunnel sous la Manche et Rosa Parks.",
-  "bytes": 3050349,
-  "duration": 381
  }
 ]
