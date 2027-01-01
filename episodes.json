@@ -1,5 +1,12 @@
 [
  {
+  "date": "2027-01-01",
+  "title": "Vendredi 1er janvier : l'année du franc lourd",
+  "summary": "Bonne année ! Derniers vœux de Macron, trêve en Ukraine, Kim et la Chine, drones cubains, Apple au sommet et Nvidia en baisse, le mode d'emploi du manager, Uttarayan à Ahmedabad, la folie du sauna en Corée, Bergson, le nouveau franc de 1960 et l'Acte d'Union de 1801.",
+  "bytes": 2993325,
+  "duration": 374
+ },
+ {
   "date": "2026-12-31",
   "title": "Jeudi 31 décembre : namahage et étoiles rallumées",
   "summary": "Cyberattaques contre l'État, trêve en Ukraine, Taïwan, Cuba au Congrès, Apple et ses soldes japonaises, les puces de Google ; le mémo de six pages d'Amazon ; les namahage d'Oga ; le réveillon des jeunes Chinois ; Apollinaire ; la loi de 1913 sur les monuments historiques ; la Compagnie des Indes orientales.",
@@ -201,12 +208,5 @@
   "summary": "Une pensée pour Pépé et bonne fête à François ; 49.3 sur le budget, OTAN à Bruxelles, Malaisie, la Fed, Apple en rouge et Google agent ; la méthode WRAP, saint François-Xavier à Goa, les tendances YouTube en Corée, Vauvenargues, Hohenlinden et le premier SMS.",
   "bytes": 3385965,
   "duration": 423
- },
- {
-  "date": "2026-12-02",
-  "title": "Mercredi 2 décembre : Austerlitz et radis de Kyoto",
-  "summary": "Sarkozy condamné en appel, mines dans le détroit d'Ormuz, Kim Jong Un à Pékin, loi américaine sur les autorisations de projets, Siri et la presse, Tap to Share d'Android ; la règle du pic et de la fin ; le daikon-daki de Kyoto ; des bus devenus cafés en Chine ; Montesquieu ; Austerlitz ; la première pile atomique de Fermi.",
-  "bytes": 3083565,
-  "duration": 385
  }
 ]
